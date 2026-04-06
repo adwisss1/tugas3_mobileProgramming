@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Student Profile</string>
+    <string name="registrasi">Registrasi Mahasiswa</string>
+    <string name="profil">Profil Mahasiswa</string>
+    <string name="btn_tampilkan">Tampilkan Profil</string>
+    <string name="btn_kembali">Kembali ke Registrasi</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_blue">#2563EB</color>
+    <color name="primary_dark_blue">#1D4ED8</color>
+    <color name="secondary_blue">#3B82F6</color>
+    <color name="accent_green">#10B981</color>
+    <color name="accent_purple">#8B5CF6</color>
+    <color name="accent_orange">#F59E0B</color>
+    <color name="background_light">#F3F4F6</color>
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#4B5563</color>
+    <color name="hint_color">#9CA3AF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="card_border">#E5E7EB</color>
+</resources>
